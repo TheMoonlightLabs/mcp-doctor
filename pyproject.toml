@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-doctor"
+version = "0.1.0"
+description = "Zero-dependency Python CLI & MCP server for auditing MCP configs and probing live MCP stdio servers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "@soren", email = "soren@moonlightlabs.dev"}]
+keywords = ["mcp", "cli", "devtools", "security", "audit"]
+
+[project.scripts]
+mcp-doctor = "mcp_doctor:main"
